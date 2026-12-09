@@ -1,8 +1,8 @@
 {
 	"name": "@absolutejs/auth-expo",
-	"version": "0.0.6",
+	"version": "0.0.7",
 	"description": "Expo native runtime adapter for @absolutejs/auth",
-	"license": "BSL-1.1",
+	"license": "BUSL-1.1",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
