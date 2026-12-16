@@ -1,72 +1,84 @@
 {
-	"name": "@absolutejs/auth-expo",
-	"version": "0.0.8",
-	"description": "Expo native runtime adapter for @absolutejs/auth",
-	"license": "BUSL-1.1",
-	"type": "module",
-	"main": "./dist/index.js",
-	"module": "./dist/index.js",
-	"types": "./dist/index.d.ts",
-	"exports": {
-		".": {
-			"types": "./dist/index.d.ts",
-			"import": "./dist/index.js",
-			"default": "./dist/index.js"
-		}
-	},
-	"files": [
-		"CHANGELOG.md",
-		"LICENSE",
-		"README.md",
-		"changelog.json",
-		"dist"
-	],
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/absolutejs/auth-expo.git"
-	},
-	"homepage": "https://github.com/absolutejs/auth-expo",
-	"bugs": {
-		"url": "https://github.com/absolutejs/auth-expo/issues"
-	},
-	"scripts": {
-		"build": "bun build src/index.ts --outdir dist --target=browser --external @absolutejs/auth --external @noble/curves --external expo-crypto --external expo-linking --external expo-secure-store --external expo-web-browser --external react-native && tsc -p tsconfig.build.json",
-		"test": "bun test",
-		"typecheck": "tsc --noEmit",
-		"check": "bun run typecheck && bun run test && bun run build && npm pack --dry-run",
-		"check:package": "absolute-changelog check",
-		"prepublishOnly": "bun run check:package"
-	},
-	"dependencies": {
-		"@absolutejs/auth": "0.111.0",
-		"@noble/curves": "2.4.0",
-		"expo-crypto": "~57.0.2"
-	},
-	"peerDependencies": {
-		"expo-linking": "~57.0.8",
-		"expo-secure-store": "~57.0.2",
-		"expo-web-browser": "~57.0.2",
-		"react-native": "0.86.x"
-	},
-	"devDependencies": {
-		"@absolutejs/changelog": "^0.6.0",
-		"@types/bun": "^1.2.9",
-		"expo-linking": "~57.0.8",
-		"expo-secure-store": "~57.0.2",
-		"expo-web-browser": "~57.0.2",
-		"react": "19.2.3",
-		"react-native": "0.86.3",
-		"typescript": "~6.0.3"
-	},
-	"keywords": [
-		"absolutejs",
-		"authentication",
-		"expo",
-		"oauth",
-		"oidc",
-		"pkce"
-	],
-	"publishConfig": {
-		"access": "public"
-	}
+  "name": "@absolutejs/auth-expo",
+  "version": "0.0.9",
+  "description": "Expo native runtime adapter for @absolutejs/auth",
+  "license": "BUSL-1.1",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./manifest": {
+      "types": "./manifest.d.mts",
+      "import": "./manifest.mjs",
+      "default": "./manifest.mjs"
+    },
+    "./manifest.json": "./manifest.json"
+  },
+  "files": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "changelog.json",
+    "dist",
+    "manifest.json",
+    "manifest.mjs",
+    "manifest.d.mts"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/absolutejs/auth-expo.git"
+  },
+  "homepage": "https://github.com/absolutejs/auth-expo",
+  "bugs": {
+    "url": "https://github.com/absolutejs/auth-expo/issues"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target=browser --external @absolutejs/auth --external @noble/curves --external expo-crypto --external expo-linking --external expo-secure-store --external expo-web-browser --external react-native && tsc -p tsconfig.build.json",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "check": "bun run typecheck && bun run test && bun run build && npm pack --dry-run",
+    "check:package": "absolute-changelog check",
+    "prepublishOnly": "bun run check:package"
+  },
+  "dependencies": {
+    "@absolutejs/auth": "0.111.0",
+    "@noble/curves": "2.4.0",
+    "expo-crypto": "~57.0.2"
+  },
+  "peerDependencies": {
+    "expo-linking": "~57.0.8",
+    "expo-secure-store": "~57.0.2",
+    "expo-web-browser": "~57.0.2",
+    "react-native": "0.86.x"
+  },
+  "devDependencies": {
+    "@absolutejs/changelog": "^0.6.0",
+    "@types/bun": "^1.2.9",
+    "expo-linking": "~57.0.8",
+    "expo-secure-store": "~57.0.2",
+    "expo-web-browser": "~57.0.2",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "typescript": "~6.0.3"
+  },
+  "keywords": [
+    "absolutejs",
+    "authentication",
+    "expo",
+    "oauth",
+    "oidc",
+    "pkce"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "absolutejs": {
+    "manifestContract": 2
+  }
 }

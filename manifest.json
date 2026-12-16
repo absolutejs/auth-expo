@@ -1,0 +1,43 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/auth-expo",
+    "category": "auth",
+    "tagline": "Integrate AbsoluteJS authentication into Expo apps",
+    "description": "Expo native runtime adapter for @absolutejs/auth",
+    "docsUrl": "https://github.com/absolutejs/auth-expo"
+  },
+  "discovery": {
+    "intents": ["integrate AbsoluteJS authentication into Expo apps"],
+    "keywords": ["auth", "expo"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Import @absolutejs/auth-expo in application code."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": [],
+  "requires": {
+    "peers": [
+      {
+        "name": "expo-linking",
+        "range": "~57.0.8"
+      },
+      {
+        "name": "expo-secure-store",
+        "range": "~57.0.2"
+      },
+      {
+        "name": "expo-web-browser",
+        "range": "~57.0.2"
+      },
+      {
+        "name": "react-native",
+        "range": "0.86.x"
+      }
+    ]
+  }
+}
