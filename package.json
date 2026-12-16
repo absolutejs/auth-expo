@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/auth-expo",
-  "version": "0.0.9",
+  "version": "0.0.10",
   "description": "Expo native runtime adapter for @absolutejs/auth",
   "license": "BUSL-1.1",
   "type": "module",
@@ -47,7 +47,7 @@
     "prepublishOnly": "bun run check:package"
   },
   "dependencies": {
-    "@absolutejs/auth": "0.111.0",
+    "@absolutejs/auth": "0.113.3",
     "@noble/curves": "2.4.0",
     "expo-crypto": "~57.0.2"
   },
